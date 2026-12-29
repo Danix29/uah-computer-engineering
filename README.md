@@ -4,6 +4,9 @@
 
 [![University](https://img.shields.io/badge/University-UAH-FF2A2A?style=for-the-badge)](https://www.uah.es/)
 [![Degree](https://img.shields.io/badge/Degree-Computer_Engineering-161616?style=for-the-badge)](https://github.com/Danix29)
+![Code Repos](https://img.shields.io/badge/Code_Repos-8-1D9E75?style=for-the-badge)
+![Subject Guides](https://img.shields.io/badge/Subject_Guides-22-FF2A2A?style=for-the-badge)
+![Years](https://img.shields.io/badge/Years-2024–2028-161616?style=for-the-badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-EAEAEA?style=for-the-badge&labelColor=0B0B0B)](LICENSE)
 
 </div>
