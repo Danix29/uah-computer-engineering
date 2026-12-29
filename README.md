@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,100:FF2A2A&height=180&section=header&text=UAH%20Computer%20Engineering&fontSize=34&fontColor=EAEAEA&fontAlignY=38&desc=B.S.%20Degree%20%C2%B7%202024%E2%80%932028%20%C2%B7%20Coursework%20Hub%20%26%20Subject%20Guides&descAlignY=60&descColor=EAEAEA" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,100:FF2A2A&height=180&section=header&text=UAH%20Computer%20Engineering&fontSize=34&fontColor=EAEAEA&fontAlignY=38&desc=B.S.%20Degree%20%C2%B7%202024%E2%80%932028%20%C2%B7%20Coursework%20Hub%20%C2%B7%20Subject%20Guides&descAlignY=60&descColor=EAEAEA" width="100%"/>
 
 <div align="center">
 
