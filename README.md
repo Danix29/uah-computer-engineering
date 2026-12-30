@@ -1,13 +1,14 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,100:FF2A2A&height=180&section=header&text=UAH%20Computer%20Engineering&fontSize=34&fontColor=EAEAEA&fontAlignY=38&desc=B.S.%20Degree%20%C2%B7%202024%E2%80%932028%20%C2%B7%20Coursework%20Hub%20%C2%B7%20Subject%20Guides&descAlignY=60&descColor=EAEAEA" width="100%"/>
+![UAH Computer Engineering Coursework & Labs Hub](docs/hero-banner.png)
 
 <div align="center">
 
-[![University](https://img.shields.io/badge/University-UAH-FF2A2A?style=for-the-badge)](https://www.uah.es/)
-[![Degree](https://img.shields.io/badge/Degree-Computer_Engineering-161616?style=for-the-badge)](https://github.com/Danix29)
-![Code Repos](https://img.shields.io/badge/Code_Repos-8-1D9E75?style=for-the-badge)
-![Subject Guides](https://img.shields.io/badge/Subject_Guides-22-FF2A2A?style=for-the-badge)
-![Years](https://img.shields.io/badge/Years-2024–2028-161616?style=for-the-badge)
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAEAEA?style=for-the-badge&labelColor=0B0B0B)](LICENSE)
+[![University](https://img.shields.io/badge/University-UAH-FF2A2A?style=flat-square)](https://www.uah.es/)
+[![Degree](https://img.shields.io/badge/Degree-Computer_Engineering_(240_ECTS)-161616?style=flat-square)](https://github.com/Danix29)
+![Code Repos](https://img.shields.io/badge/Code_Repos-8-1D9E75?style=flat-square)
+![Subject Guides](https://img.shields.io/badge/Subject_Guides-22-FF2A2A?style=flat-square)
+![PQC Extensions](https://img.shields.io/badge/PQC_Lab_Extensions-4-0284C7?style=flat-square)
+![Years](https://img.shields.io/badge/Years-2024%E2%80%932028-161616?style=flat-square)
+[![License: MIT](https://img.shields.io/badge/License-MIT-334155?style=flat-square)](LICENSE)
 
 </div>
 
@@ -15,25 +16,25 @@
 
 ## About
 
-Centralized hub for the **B.S. in Computer Engineering** (*Grado en Ingeniería Informática*) at **Universidad de Alcalá (2024–2028)**.
+Centralized hub for the **B.S. in Computer Engineering** (*Grado en Ingeniería Informática*, 240 ECTS) at **Universidad de Alcalá (2024–2028)**.
 
-- Subjects with **substantial code, labs, or engineering deliverables** keep their own dedicated public repository (listed right below).
-- Theoretical subjects, syllabi, and upcoming 2026–27 coursework guides are **consolidated here by academic year** to keep my GitHub profile clean and easy to navigate.
+- Subjects with **substantial code, executed benchmarks, visual captures, CI pipelines, or lab deliverables** keep their own dedicated public repository below.
+- Theoretical subjects, syllabi, and 2026–27 coursework guides are **consolidated here by academic year** to keep the profile organized and easy to browse.
 
 ---
 
 ## Repositories with Code & Lab Deliverables
 
-| Subject | Repository | Main Stack | Highlights |
-|---------|------------|------------|------------|
-| Advanced Programming | [programacion-avanzada](https://github.com/Danix29/programacion-avanzada) | Java · RMI · Swing | *Batalla de Hawkins*: distributed concurrent simulation (`CyclicBarrier`, `Semaphore`, RMI) |
-| Algorithms & Complexity | [algoritmia](https://github.com/Danix29/algoritmia) | Python | Dual-constraint 0/1 Knapsack (DP), TSP Branch & Bound, Floyd-Warshall, Held-Karp |
-| Databases | [bases-datos](https://github.com/Danix29/bases-datos) | Oracle · SQL · PL/SQL | Formula 1 database (589K lap records), audit triggers, 4 RBAC roles |
-| Advanced Databases | [bases-datos-avanzadas](https://github.com/Danix29/bases-datos-avanzadas) | PostgreSQL · Python · SQL | Physical storage internals on 30M rows, B-Tree vs Hash, partitioning, `pg_statio` |
-| Operating Systems | [sistemas-operativos](https://github.com/Danix29/sistemas-operativos) | C · POSIX · pthreads | Custom minishell & mutex-synchronized race simulation |
-| Software Engineering | [ingenieria-software](https://github.com/Danix29/ingenieria-software) | Java · UML · JUnit | Full UML suite, IEEE 830 SRS, white/black-box testing |
-| Computer Networks II | [arquitectura-redes-2](https://github.com/Danix29/arquitectura-redes-2) | Cisco Packet Tracer | OSPF, BGP, EIGRP, VLANs, Spanning Tree topologies |
-| Language Processors | [procesadores-lenguaje](https://github.com/Danix29/procesadores-lenguaje) | ANTLR4 · Python · C | Compiler construction, lexers, parsers & ASTs (group repos private during grading) |
+| Subject | Repository | Main Stack & CI | Highlights |
+|---|---|---|---|
+| **Advanced Programming** | [programacion-avanzada](https://github.com/Danix29/programacion-avanzada) | `Java 21` · `RMI` · `Swing` · `JDK 24 PQC` | Live *Batalla de Hawkins* Swing/RMI simulation (`CyclicBarrier`, `Semaphore`, `ReentrantReadWriteLock`, captures & log) + `pqc-jdk24-demo` (ML-KEM-768 / ML-DSA-65, 42 JUnit tests) |
+| **Algorithms & Complexity** | [algoritmia](https://github.com/Danix29/algoritmia) | `Python` · `PQC NTT` [![CI](https://github.com/Danix29/algoritmia/actions/workflows/ci.yml/badge.svg)](https://github.com/Danix29/algoritmia/actions/workflows/ci.yml) | Dual-constraint 0/1 Knapsack (DP), TSP Branch & Bound (up to **−72.1%** nodes), Floyd-Warshall, campus route visuals & `pqc_ntt_lab` (**8.5×** NTT speedup, 31 tests) |
+| **Databases** | [bases-datos](https://github.com/Danix29/bases-datos) | `PostgreSQL` · `PL/pgSQL` · `Python` | Formula 1 relational DB (**638,980 verified records** across 9 tables), two-phase ETL, JSONB audit triggers, 4 RBAC roles & transactional `psycopg2` client |
+| **Advanced Databases** | [bases-datos-avanzadas](https://github.com/Danix29/bases-datos-avanzadas) | `PostgreSQL` · `Python` · `SQL` | Physical storage internals on 30M rows (`PL1Final.sql`, B-Tree vs Hash, `HASH(20)` / `LIST(86)` partitioning, `pg_statio`) & 40.3M-row normalized music CSV generator (`CSVMusicos.py`) |
+| **Operating Systems** | [sistemas-operativos](https://github.com/Danix29/sistemas-operativos) | `C` · `POSIX` · `pthreads` [![CI](https://github.com/Danix29/sistemas-operativos/actions/workflows/ci.yml/badge.svg)](https://github.com/Danix29/sistemas-operativos/actions/workflows/ci.yml) | Custom UNIX minishell, mutex-synchronized race sim & `lab-pqc-constant-time` (`dudect` KyberSlash timing checks & ML-KEM-768 pthread scaling) |
+| **Software Engineering** | [ingenieria-software](https://github.com/Danix29/ingenieria-software) | `Java 21` · `Maven` · `UML` · `JUnit 5` [![CI](https://github.com/Danix29/ingenieria-software/actions/workflows/ci.yml/badge.svg)](https://github.com/Danix29/ingenieria-software/actions/workflows/ci.yml) | 7 Draw.io UML models (IEEE 830 SRS, deployment & sequence flows) & `AgendaDigital` (**35/35** JUnit 5 tests passing in CI) |
+| **Computer Networks II** | [arquitectura-redes-2](https://github.com/Danix29/arquitectura-redes-2) | `Cisco IOS` · `Packet Tracer` · `PQC` | 5-router Cisco 2620XM OSPF Area 0 lab (SPF, failover, ECMP, non-preemptive DR/BDR) & `docs/pqc-network-impact.md` (RFC 10024 / 9370 / 6928) |
+| **Language Processors** | [procesadores-lenguaje](https://github.com/Danix29/procesadores-lenguaje) | `ANTLR 4` · `Python` · `Java` · `C` | Dual-track C− subset compiler (→ RISC-V) & battle-log DSL processor (group repos kept private during grading) |
 
 ---
 
